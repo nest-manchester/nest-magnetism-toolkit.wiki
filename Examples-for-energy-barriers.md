@@ -43,7 +43,7 @@ Plotting:
     plot_leg = legend('Energy barrier 1','Energy barrier 2');   
     set(plot_leg,'FontSize',fontsiz);
 
-
+![](https://github.com/nest-manchester/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_example_01.png)
 
 If you'd prefer the energy barrier to be output in units of k<sub>B</sub>T. Specify the Boltzmann constant and temperature:
 
@@ -54,3 +54,5 @@ And divide the energy barrier by k<sub>B</sub>T:
 
     energy_barrier1_kBT = energy_barrier1/(kB*temp) % energy barrier in units of kBT
     energy_barrier2_kBT = energy_barrier2/(kB*temp) % energy barrier in units of kBT
+
+![](https://github.com/nest-manchester/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_sl_example_02.png)
