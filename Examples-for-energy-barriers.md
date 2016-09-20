@@ -1,6 +1,6 @@
 ## Energy barriers#
 
-This example demonstrates the basic functions of the energybarrier.m function. The function finds the energy barrier single layer an arbitrary ferromagnetic shape subject to an applied field, the function only requires a field and applied angle. The geometry is specified below as an cylinder. However, it is not necessary to specify a shape unless also calculating demagnetising factors, see [demagnetising factor examples](https://github.com/nest-manchester/nest-magnetism-toolkit/wiki/Examples-for-demagnetising-factor). All units are assumed to be in SI units, and dimensions are specified in nm.
+This example demonstrates the basic functions of the energybarrier.m function. The function finds the energy barrier single layer an arbitrary ferromagnetic shape subject to an applied field, the function requires a known applied field and angle, and the objects anisotropy, saturation magnetisation and volume. The geometry is specified below as an cylinder. However, it is not necessary to specify a shape unless also calculating demagnetising factors, see [demagnetising factor examples](https://github.com/nest-manchester/nest-magnetism-toolkit/wiki/Examples-for-demagnetising-factor). All units are assumed to be in SI units, and dimensions are specified in nm.
 
     a = 8/2; % semi major axis in nm
     b = a; % semi minor axis in nm`
