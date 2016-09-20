@@ -50,7 +50,7 @@ If you'd prefer the output in terms of k<sub>B</sub>T then:
 
 ### `S_factors` 
 
-The energy barrier function for ECC structures, uses a function called s_factors to include the magnetostatic interaction between layers. These appear as ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35379.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq76388.png) in the equation to calculate energy: 
+The energy barrier function for ECC structures, uses a function called `S_factors_fast` to include the magnetostatic interaction between layers. These appear as ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35379.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq76388.png) in the equation to calculate energy: 
 
 ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35794.png)
     ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq58392.png)
