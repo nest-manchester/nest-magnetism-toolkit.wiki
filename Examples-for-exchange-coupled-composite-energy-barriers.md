@@ -23,10 +23,10 @@ Specify the magnetic properties for both layers:
     m_h = 1000*1e3;  % hard layer saturation magnetisation in A/m
     m_s = 1400*1e3; % soft layer saturation magnetisation in A/m
 
-   k_h_c = 1.16E+06;   %  hard layer crystalline anisotropy in J/m^3   
-   k_s_c = 0.1*1*1e6;    % soft layer crystalline anisotropy in J/m^3   
+    k_h_c = 1.16E+06;   %  hard layer crystalline anisotropy in J/m^3   
+    k_s_c = 0.1*1*1e6;    % soft layer crystalline anisotropy in J/m^3   
 
-   j_xc = 5*1e-3; % exchange coupling in J/m^2  
+    j_xc = 5*1e-3; % exchange coupling in J/m^2  
 
 Specify the applied field and field angle, as in the single layer example, field and field angle can be single values or an array of values, but must be the same size.
 
