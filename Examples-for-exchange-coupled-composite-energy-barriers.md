@@ -1,6 +1,6 @@
 ## Energy barriers for exchange coupled composites #
 
-This example demonstrates the basic functions of the [energybarrier_ecc.m function](https://github.com/nest-manchester/nest-magnetism-toolkit/blob/master/Energy-Barriers_Coercivity_Demag/Basic-Routines/energybarrier_ecc.m). The function finds the energy barrier for bilayer exchange coupled composite ferromagnetic objects of a cylindrical shape subject to an applied field. The geometry is specified below as an cylinder. Unlike the function calculating single layer energy barriers, the magnetostatic effect between layers must be accounted for. Therefore the shape must be known and in this case is restricted to a cylindrical shape, although other shapes can be added, see end note on 'S_factors'. For simplicity demagnetising factors have not been included, see demagnetising factor examples for how to include them. All units are assumed to be in SI units, and dimensions are specified in nm.
+This example demonstrates the basic functions of the [`energybarrier_ecc.m`](https://github.com/nest-manchester/nest-magnetism-toolkit/blob/master/Energy-Barriers_Coercivity_Demag/Basic-Routines/energybarrier_ecc.m). The function finds the energy barrier for bilayer exchange coupled composite ferromagnetic objects of a cylindrical shape subject to an applied field. The geometry is specified below as an cylinder. Unlike the function calculating single layer energy barriers, the magnetostatic effect between layers must be accounted for. Therefore the shape must be known and in this case is restricted to a cylindrical shape, although other shapes can be added, see end note on `S_factors`. For simplicity demagnetising factors have not been included, see demagnetising factor examples for how to include them. All units are assumed to be in SI units, and dimensions are specified in nm.
 
 Specify the island geometry for both layers, in this a cylinder with the properties:
 
@@ -47,3 +47,12 @@ If you'd prefer the output in terms of k<sub>B</sub>T then:
 
     energy_barrier1_kBT = energy_barrier1/(kB*temp); % energy barrier in units of kBT
     energy_barrier2_kBT = energy_barrier2/(kB*temp); % energy barrier in units of kBT
+
+### `S_factors` 
+
+The energy barrier function for ECC structures, uses a function called s_factors to include the magnetostatic interaction between layers. These appear as ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35379.png) and ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq76388.png) in the equation to calculate energy: 
+
+![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq35794.png)
+    ![](https://github.com/jetalbot/statistical_BPM_write_error_model/blob/master/Images/EnergyBarrier/energybarrier_ecc_eq58392.png)
+
+In the [`energybarrier_ecc.m`](https://github.com/nest-manchester/nest-magnetism-toolkit/blob/master/Energy-Barriers_Coercivity_Demag/Basic-Routines/energybarrier_ecc.m) function these S factors are calculated from an integral that assumes both layers are of cylindrical shape. It is possible to calculate for other shapes but the integral used by `S_factors_fast` in [`energybarrier_ecc.m`](https://github.com/nest-manchester/nest-magnetism-toolkit/blob/master/Energy-Barriers_Coercivity_Demag/Basic-Routines/energybarrier_ecc.m) would have to be changed.  
